@@ -41,7 +41,7 @@ Fix the footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@4115a1fae2fd14cf59ff0c9176478c9eb823621c/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@b389093489f1087cab39d5e1eb25f8a6fe8931ab/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
           
@@ -62,7 +62,7 @@ Fix the footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@4115a1fae2fd14cf59ff0c9176478c9eb823621c/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@b389093489f1087cab39d5e1eb25f8a6fe8931ab/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
           
@@ -104,7 +104,7 @@ Please consider [making a donation][9].
     -->
 * **2026-11-27**
 
-  * initial version (commit 4115a1fae2fd14cf59ff0c9176478c9eb823621c)
+  * initial version (commit b389093489f1087cab39d5e1eb25f8a6fe8931ab)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: https://www.squarespace.com/pricing
