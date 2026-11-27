@@ -104,7 +104,7 @@ Please consider [making a donation][9].
     -->
 * **2026-11-27**
 
-  * initial version (commit 5fc32ec44199dbd7f527dca95b9c97f4e44575d7)
+  * initial version (commit 4115a1fae2fd14cf59ff0c9176478c9eb823621c)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: https://www.squarespace.com/pricing
