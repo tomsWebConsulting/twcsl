@@ -41,7 +41,7 @@ Fix the footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@5fc32ec44199dbd7f527dca95b9c97f4e44575d7/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js" type="module"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@4115a1fae2fd14cf59ff0c9176478c9eb823621c/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
           
@@ -62,7 +62,7 @@ Fix the footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@5fc32ec44199dbd7f527dca95b9c97f4e44575d7/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js" type="module"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@4115a1fae2fd14cf59ff0c9176478c9eb823621c/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
           
