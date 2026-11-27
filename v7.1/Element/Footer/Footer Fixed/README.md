@@ -41,6 +41,8 @@ Fix the footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@df0422dd5629c558aab4b73ab9aa3b3ea62dd826/Block/Calendar/Calendar%20Block%20All%20Day%20Time%20Hide/calendar%20block%20all%20day%20time%20hide.min.css" rel="stylesheet" type="text/css">
+          
           <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@b389093489f1087cab39d5e1eb25f8a6fe8931ab/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
@@ -61,6 +63,8 @@ Fix the footer at the bottom of the viewport.
         <!-- begin TWC Footer Fixed -->
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
+          
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@df0422dd5629c558aab4b73ab9aa3b3ea62dd826/Block/Calendar/Calendar%20Block%20All%20Day%20Time%20Hide/calendar%20block%20all%20day%20time%20hide.min.css" rel="stylesheet" type="text/css">
           
           <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@b389093489f1087cab39d5e1eb25f8a6fe8931ab/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
