@@ -41,9 +41,9 @@ Fix the footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@b389093489f1087cab39d5e1eb25f8a6fe8931ab/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@367ab308fccfa96c3959a13487295993e8de1848/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@b389093489f1087cab39d5e1eb25f8a6fe8931ab/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@367ab308fccfa96c3959a13487295993e8de1848/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
           
@@ -64,9 +64,9 @@ Fix the footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@b389093489f1087cab39d5e1eb25f8a6fe8931ab/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@367ab308fccfa96c3959a13487295993e8de1848/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@b389093489f1087cab39d5e1eb25f8a6fe8931ab/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@367ab308fccfa96c3959a13487295993e8de1848/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
           
@@ -108,7 +108,7 @@ Please consider [making a donation][9].
     -->
 * **2026-11-27**
 
-  * initial version (commit b389093489f1087cab39d5e1eb25f8a6fe8931ab)
+  * initial version (commit 367ab308fccfa96c3959a13487295993e8de1848)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: https://www.squarespace.com/pricing
