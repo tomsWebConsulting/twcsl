@@ -27,7 +27,7 @@ separately.
 
 ## Layout Overview
 
-twcsl contains 687 effects. Each effect has it's own version number, code,
+twcsl contains 690 effects. Each effect has it's own version number, code,
 read me, and etc. Each effect is independant. In other words all the effects are
 not necessarily designed to work together.
 
@@ -951,6 +951,12 @@ not necessarily designed to work together.
       
     * [Member Area](v7.1/Element/Member%20Area)
       
+    * [Footer](v7.1/Element/Footer)
+      
+      * [Footer Fixed](v7.1/Element/Footer/Footer%20Fixed)
+        
+        * [Footer Fixed.bbprojectd](v7.1/Element/Footer/Footer%20Fixed/Footer%20Fixed.bbprojectd)
+          
     * [Element Border](v7.1/Element/Element%20Border)
       
     * [Body](v7.1/Element/Body)
