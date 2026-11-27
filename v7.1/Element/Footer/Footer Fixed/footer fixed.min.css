@@ -1,0 +1,18 @@
+/*!
+
+  footer fixed
+  
+  License           : < https://tinyurl.com/s872fb68 >
+  
+  Version           : 0.1.0
+  
+  Squarespace
+  Version           : 7.1
+  
+  Copyright         : 2026 Thomas Creedon
+                      
+                      Tom's Web Consulting
+                      
+                      < http://www.tomsWeb.consulting/ >
+  
+  */body:not(.sqs-is-page-editing) #siteWrapper>div{&:first-child{--margin-bottom:unset;margin-bottom:var( --margin-bottom )}&:last-child{bottom:0;position:fixed}}
