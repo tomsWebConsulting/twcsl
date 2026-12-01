@@ -4,7 +4,7 @@
   
   License           : < https://tinyurl.com/s872fb68 >
   
-  Version           : 0.1.0
+  Version           : 0.1.1
   
   Squarespace
   Version           : 7.1
@@ -17,21 +17,26 @@
   
   */
   
-body:not( .sqs-is-page-editing ) #siteWrapper > div {
+body:not( .sqs-is-page-editing ) #siteWrapper {
 
-  &:first-child {
+  --twc-ff-margin-bottom : unset;
   
-    --margin-bottom : unset;
-    
-    margin-bottom : var( --margin-bottom );
-    
-    }
-    
-  &:last-child {
+  & > div {
   
-    bottom : 0;
-    position : fixed;
+    &:first-child {
     
+      margin-bottom : var( --twc-ff-margin-bottom );
+      
+      }
+      
+    &:last-child {
+    
+      bottom : 0;
+      position : fixed;
+      width : 100%;
+      
+      }
+      
     }
     
   }

@@ -4,11 +4,11 @@
 
 ### Synopsis
 
-Fix the footer at the bottom of the viewport.
+Fix the Footer at the bottom of the viewport.
 
 ### Version
 
-  * 0.1.0
+  * 0.1.1
 
 #### Squarespace Version
 
@@ -34,7 +34,8 @@ Fix the footer at the bottom of the viewport.
       Use this option when you want to have this effect on only one Page.
       
       * Add the following code to Page Settings > Advanced >
-        Page Header Code Injection for the Page.
+        Page Header Code Injection for the Page. Refer to [Inject code to a
+        specific page][6] for details.
         
         ```html
         <!-- begin TWC Footer Fixed -->
@@ -48,8 +49,6 @@ Fix the footer at the bottom of the viewport.
           <!-- end TWC Footer Fixed -->
           
         ```
-        
-        Refer to [Inject code to a specific page][6] for details.
         
     * Site-wide
     
@@ -99,13 +98,12 @@ Please consider [making a donation][9].
 
 ## Changes
 
-<!-- * **2025-12-30**
+* **2026-11-30**
 
-  * moved options out of main code
-  * removed jQuery dependency
-  * removed twcsl dependency
-  * bumped version to 0.4.0
-    -->
+  * lifted and exposed margin-bottom CSS variable
+  * fixed issue with footer not being 100%
+  * bumped version to 0.1.1 (commit 367ab308fccfa96c3959a13487295993e8de1848)
+    
 * **2026-11-27**
 
   * initial version (commit 367ab308fccfa96c3959a13487295993e8de1848)

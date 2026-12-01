@@ -4,7 +4,7 @@
   
   License           : < https://tinyurl.com/s872fb68 >
   
-  Version           : 0.1.0
+  Version           : 0.1.1
   
   Squarespace
   Version           : 7.1
@@ -25,7 +25,7 @@
   
     title = 'Footer Fixed',
     
-    version = '0.1.0',
+    version = '0.1.1',
     
     s = `${ title } v${ version }
     
@@ -41,16 +41,18 @@
   
   const loadCallback = ( ) => {
   
-    const siteWrapperElement = document
+    const
     
-      .getElementById (
+      codeKey = 'twc-ff',
       
-        'siteWrapper'
+      siteWrapperElement = document
+      
+        .getElementById (
         
-        );
-        
-    let element;
-    
+          'siteWrapper'
+          
+          );
+          
     siteWrapperElement
     
       .insertAdjacentHTML (
@@ -135,13 +137,13 @@
       
       ( ) => {
       
-        divElementFirst
+        siteWrapperElement
         
           .style
           
           .setProperty (
           
-            '--margin-bottom',
+            `--${ codeKey }-margin-bottom`,
             
             [
             

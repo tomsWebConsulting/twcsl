@@ -4,7 +4,7 @@
   
   License           : < https://tinyurl.com/s872fb68 >
   
-  Version           : 0.1.0
+  Version           : 0.1.1
   
   Squarespace
   Version           : 7.1
@@ -15,4 +15,4 @@
                       
                       < http://www.tomsWeb.consulting/ >
   
-  */body:not(.sqs-is-page-editing) #siteWrapper>div{&:first-child{--margin-bottom:unset;margin-bottom:var( --margin-bottom )}&:last-child{bottom:0;position:fixed}}
+  */body:not(.sqs-is-page-editing) #siteWrapper{--twc-ff-margin-bottom:unset;&>div{&:first-child{margin-bottom:var( --twc-ff-margin-bottom )}&:last-child{bottom:0;position:fixed;width:100%}}}
