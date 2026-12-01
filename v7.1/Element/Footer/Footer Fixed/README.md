@@ -42,9 +42,9 @@ Fix the Footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@367ab308fccfa96c3959a13487295993e8de1848/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@f52ec6889573e88c914a7c315e7759f928dee464/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@367ab308fccfa96c3959a13487295993e8de1848/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@f52ec6889573e88c914a7c315e7759f928dee464/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
           
@@ -63,9 +63,9 @@ Fix the Footer at the bottom of the viewport.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@367ab308fccfa96c3959a13487295993e8de1848/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@f52ec6889573e88c914a7c315e7759f928dee464/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@367ab308fccfa96c3959a13487295993e8de1848/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@f52ec6889573e88c914a7c315e7759f928dee464/v7.1/Element/Footer/Footer%20Fixed/footer%20fixed.min.js"></script>
           
           <!-- end TWC Footer Fixed -->
           
@@ -102,7 +102,7 @@ Please consider [making a donation][9].
 
   * lifted and exposed margin-bottom CSS variable
   * fixed issue with footer not being 100%
-  * bumped version to 0.1.1 (commit 367ab308fccfa96c3959a13487295993e8de1848)
+  * bumped version to 0.1.1 (commit f52ec6889573e88c914a7c315e7759f928dee464)
     
 * **2026-11-27**
 
