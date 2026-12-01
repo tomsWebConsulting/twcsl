@@ -59,7 +59,7 @@ Assign random Sitemap URLs to Button Blocks.
         
     * Site-wide
     
-      Use this option when you want to have this effect on all Store Pages.
+      Use this option when you want to have this effect on all Pages.
       
       * v7.1
       

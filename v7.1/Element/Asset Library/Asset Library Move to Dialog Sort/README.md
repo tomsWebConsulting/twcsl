@@ -8,7 +8,7 @@ Alphabetically sort the folders listed in the Asset Library Move to... dialog.
 
 ### Version
 
-  * 0.1.0
+  * 0.2.0
 
 #### Squarespace Version
 
@@ -34,7 +34,8 @@ Please consider [making a donation][6].
 
 * **2026-11-20**
 
-  * bumped version to 0.1.0 (commit d113585a54b2c247c54f46697dcbc59502de0b34)
+  * updated to work with Effects
+  * bumped version to 0.2.0 (commit d113585a54b2c247c54f46697dcbc59502de0b34)
   
 * **2026-11-16**
 

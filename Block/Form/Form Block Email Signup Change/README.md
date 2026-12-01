@@ -4,7 +4,7 @@
 
 ### Synopsis
 
-Chnage the Email Signup text.
+Change the Email Signup text.
 
 ### Version
 
