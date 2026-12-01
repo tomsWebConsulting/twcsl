@@ -42,7 +42,7 @@ Change the last Section to an overlay.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/v7.1/Section/Section%20Last%20Overlay/section%20last%20overlay.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@98b9ee6e037daa8cfe57468c9deab4401c1a2b42/v7.1/Section/Section%20Last%20Overlay/section%20last%20overlay.min.css" rel="stylesheet" type="text/css">
           
           <!-- end TWC Section Last Overlay -->
           
@@ -61,7 +61,7 @@ Change the last Section to an overlay.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/v7.1/Section/Section%20Last%20Overlay/section%20last%20overlay.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@98b9ee6e037daa8cfe57468c9deab4401c1a2b42/v7.1/Section/Section%20Last%20Overlay/section%20last%20overlay.min.css" rel="stylesheet" type="text/css">
           
           <!-- end TWC Section Last Overlay -->
           
@@ -109,7 +109,7 @@ Please consider [making a donation][10].
   -->
 * **2026-11-30**
 
-  * initial version
+  * initial version (commit e7bfb45d18ec386c19d98d22587c959133f7946f)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: https://www.squarespace.com/pricing
