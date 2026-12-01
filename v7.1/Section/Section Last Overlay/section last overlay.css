@@ -1,0 +1,34 @@
+/*!
+
+  section last overlay
+  
+  Version           : 0.1.0
+  
+  Squarespace
+  Version           : 7.1
+  
+  Copyright         : 2026 Thomas Creedon
+                      
+                      Tom's Web Consulting < http://www.tomsWeb.consulting/ >
+  
+  no user serviceable parts below
+  
+  */
+  
+body:not( .sqs-is-page-editing ) {
+
+  #page [data-sqsp-section]:last-child {
+  
+    inset : 0;
+    min-height : unset;
+    position : fixed;
+    
+    .section-border {
+    
+      --siteBackgroundColor : transparent;
+      
+      }
+      
+    }
+    
+  }
