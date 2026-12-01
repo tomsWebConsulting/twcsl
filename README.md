@@ -27,7 +27,7 @@ separately.
 
 ## Layout Overview
 
-twcsl contains 690 effects. Each effect has it's own version number, code,
+twcsl contains 692 effects. Each effect has it's own version number, code,
 read me, and etc. Each effect is independant. In other words all the effects are
 not necessarily designed to work together.
 
@@ -836,6 +836,10 @@ not necessarily designed to work together.
     * [Section Info](v7.1/Section/Section%20Info)
       
       * [Section Info.bbprojectd](v7.1/Section/Section%20Info/Section%20Info.bbprojectd)
+        
+    * [Section Last Overlay](v7.1/Section/Section%20Last%20Overlay)
+      
+      * [Section Last Overlay.bbprojectd](v7.1/Section/Section%20Last%20Overlay/Section%20Last%20Overlay.bbprojectd)
         
     * [Page Section Background Color Change on Scroll](v7.1/Section/Page%20Section%20Background%20Color%20Change%20on%20Scroll)
       
