@@ -27,7 +27,7 @@ separately.
 
 ## Layout Overview
 
-twcsl contains 692 effects. Each effect has it's own version number, code,
+twcsl contains 696 effects. Each effect has it's own version number, code,
 read me, and etc. Each effect is independant. In other words all the effects are
 not necessarily designed to work together.
 
@@ -71,6 +71,10 @@ not necessarily designed to work together.
         
         * [Blog Page List Meta Add.bbprojectd](Page/Blog/List/Blog%20Page%20List%20Meta%20Add/Blog%20Page%20List%20Meta%20Add.bbprojectd)
           
+    * [Blog Page Non-Post Meta Noindex Tag Add](Page/Blog/Blog%20Page%20Non-Post%20Meta%20Noindex%20Tag%20Add)
+      
+      * [Blog Page Non-Post Meta Noindex Tag Add.bbprojectd](Page/Blog/Blog%20Page%20Non-Post%20Meta%20Noindex%20Tag%20Add/Blog%20Page%20Non-Post%20Meta%20Noindex%20Tag%20Add.bbprojectd)
+        
   * [Page Collection Main Page Robots No Index](Page/Page%20Collection%20Main%20Page%20Robots%20No%20Index)
     
   * [Page Tags Cache](Page/Page%20Tags%20Cache)
@@ -161,8 +165,10 @@ not necessarily designed to work together.
       
       * [Store Page Savings Percentage.bbprojectd](Page/Store/Store%20Page%20Savings%20Percentage/Store%20Page%20Savings%20Percentage.bbprojectd)
         
-    * [Store Page Product Add to Cart Button URL Redirect After Added to Cart](Page/Store/Store%20Page%20Product%20Add%20to%20Cart%20Button%20URL%20Redirect%20After%20Added%20to%20Cart)
+    * [Store Page Add to Cart Button URL Redirect After Added to Cart](Page/Store/Store%20Page%20Add%20to%20Cart%20Button%20URL%20Redirect%20After%20Added%20to%20Cart)
       
+      * [Store Page Add to Cart Button URL Redirect After Added to Cart.bbprojectd](Page/Store/Store%20Page%20Add%20to%20Cart%20Button%20URL%20Redirect%20After%20Added%20to%20Cart/Store%20Page%20Add%20to%20Cart%20Button%20URL%20Redirect%20After%20Added%20to%20Cart.bbprojectd)
+        
     * [Store Page Price Change](Page/Store/Store%20Page%20Price%20Change)
       
       * [Store Page Price Change.bbprojectd](Page/Store/Store%20Page%20Price%20Change/Store%20Page%20Price%20Change.bbprojectd)
@@ -195,6 +201,8 @@ not necessarily designed to work together.
         
       * [Store Page Detail Add To Cart Button Added Callbacks](Page/Store/Detail/Store%20Page%20Detail%20Add%20To%20Cart%20Button%20Added%20Callbacks)
         
+        * [Store Page Detail Add To Cart Button Added Callbacks.bbprojectd](Page/Store/Detail/Store%20Page%20Detail%20Add%20To%20Cart%20Button%20Added%20Callbacks/Store%20Page%20Detail%20Add%20To%20Cart%20Button%20Added%20Callbacks.bbprojectd)
+          
       * [Store Page Detail Tag Based Image Add Before Additional Info](Page/Store/Detail/Store%20Page%20Detail%20Tag%20Based%20Image%20Add%20Before%20Additional%20Info)
         
         * [Store Page Detail Tag Based Image Add Before Additional Info.bbprojectd](Page/Store/Detail/Store%20Page%20Detail%20Tag%20Based%20Image%20Add%20Before%20Additional%20Info/Store%20Page%20Detail%20Tag%20Based%20Image%20Add%20Before%20Additional%20Info.bbprojectd)
@@ -459,8 +467,6 @@ not necessarily designed to work together.
   
 * [Change Unable to Add Item to Cart Alert for Unselected Variants](Change%20Unable%20to%20Add%20Item%20to%20Cart%20Alert%20for%20Unselected%20Variants)
   
-* [Blog Non-Post Pages Meta Noindex Tag Add](Blog%20Non-Post%20Pages%20Meta%20Noindex%20Tag%20Add)
-  
 * [twcsl.bbprojectd](twcsl.bbprojectd)
   
 * [Page CSS Variable Scroll Ratio Add](Page%20CSS%20Variable%20Scroll%20Ratio%20Add)
@@ -711,6 +717,8 @@ not necessarily designed to work together.
           
         * [Store Page List Category Section Reveal](v7.1/Page/Store/List/Store%20Page%20List%20Category%20Section%20Reveal)
           
+          * [Store Page List Category Section Reveal.bbprojectd](v7.1/Page/Store/List/Store%20Page%20List%20Category%20Section%20Reveal/Store%20Page%20List%20Category%20Section%20Reveal.bbprojectd)
+            
         * [Store Page List Categories Description Add](v7.1/Page/Store/List/Store%20Page%20List%20Categories%20Description%20Add)
           
           * [Store Page List Categories Description Add.bbprojectd](v7.1/Page/Store/List/Store%20Page%20List%20Categories%20Description%20Add/Store%20Page%20List%20Categories%20Description%20Add.bbprojectd)
