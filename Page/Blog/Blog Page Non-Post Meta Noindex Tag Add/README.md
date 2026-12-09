@@ -49,7 +49,7 @@ Please consider [making a donation][11].
 
   * removed jQuery dependency
   * removed twcsl dependency
-  * bumped version to 0.3.0 (commit )
+  * bumped version to 0.3.0 (commit c910eea9fec0550c6ae008c455211b4ff1e7eeac)
   
 * **2022-06-16**
 
