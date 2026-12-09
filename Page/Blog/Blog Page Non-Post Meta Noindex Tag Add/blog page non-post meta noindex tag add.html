@@ -1,51 +1,158 @@
-<script>
+<!-- begin TWC Blog Page Non-Post Meta Noindex Tag Add -->
 
-  $( ( ) => {
+  <script>
   
-    /*
+    ( ( ) => {
     
-      blog non-post pages meta noindex tag add
+      // debugger;
       
-      License         : < https://tinyurl.com/s872fb68 >
+      /*
       
-      Version         : 0.2.0
+        blog page non-post meta noindex tag add
+        
+        License           : < https://tinyurl.com/s872fb68 >
+        
+        Version           : 0.3.0
+        
+        Squarespace
+        Versions          : 7.1, 7.0
+        
+        v7.0
+        Templates         : Avenue
+                            
+                            Bedford ( Anya, Bryant, Hayden )
+                            
+                            Brine ( Aria, Blend, Burke, Cacao, Clay, Fairfield,
+                            Feed, Foster, Greenwich, Hatch, Heights, Hunter,
+                            Hyde, Impact, Jaunt, Juke, Keene, Kin, Lincoln,
+                            Maple, Margot, Marta, Mentor, Mercer, Miller,
+                            Mojave, Moksha, Motto, Nueva, Pedro, Pursuit, Rally,
+                            Rover, Royce, Sofia, Sonora, Stella, Thorne, Vow,
+                            Wav, West )
+                            
+                            Five
+                            
+                            Montauk ( Julia, Kent, Om )
+                            
+                            your template is not listed? then it is not
+                            currently supported
+        
+        Copyright         : 2021-2026 Thomas Creedon
+                            
+                            Tom's Web Consulting
+                            
+                            < http://www.tomsWeb.consulting/ >
+        
+        no user serviceable parts below
+        
+        */
+        
+      const
       
-      SS Versions     : 7.1, 7.0
+        title = 'Blog Page Non-Post Meta Noindex Tag Add',
+        
+        version = '0.3.0',
+        
+        s = `${ title } v${ version }
+        
+          License < https://tinyurl.com/s872fb68 >
+          
+          © 2021-2026 Thomas Creedon
+          
+          Tom's Web Consulting < http://www.tomsWeb.consulting >`
+          
+          .replace ( /^\s+/gm, '' );
+          
+      console.log ( s );
       
-      v7.0 Templates  : Avenue
-                        
-                        Bedford ( Anya, Bryant, Hayden )
-                        
-                        Brine ( Aria, Blend, Burke, Cacao, Clay, Fairfield,
-                        Feed, Foster, Greenwich, Hatch, Heights, Hunter, Hyde,
-                        Impact, Jaunt, Juke, Keene, Kin, Lincoln, Maple, Margot,
-                        Marta, Mentor, Mercer, Miller, Mojave, Moksha, Motto,
-                        Nueva, Pedro, Pursuit, Rally, Rover, Royce, Sofia,
-                        Sonora, Stella, Thorne, Vow, Wav, West )
-                        
-                        Five
-                        
-                        Montauk ( Julia, Kent, Om )
-                        
-                        your template is not listed? then it is not currently
-                        supported
+      const
       
-      Dependencies    : jQuery
-                        
-                        twcsl
+        codeKey = 'twc-bpnmnta',
+        
+        domContentLoadedCallback = ( ) => {
+        
+          const isBlogPage
+          
+            =
+            
+            !!
+            
+            document
+            
+              .querySelectorAll (
+              
+                [
+                
+                  'body[ class*="collection-type-blog-" ]',
+                  
+                  'body[ class~="collection-type-blog" ]'
+                  
+                  ]
+                  
+                  .join ( ', ' )
+                  
+                )
+                
+                .length;
+                
+          // bail if not blog page
+          
+          if ( ! isBlogPage ) return;
+          
+          const isList =
+          
+            !
+            
+            Static
+            
+              .SQUARESPACE_CONTEXT
+              
+              .item
+              
+              ?.id;
+              
+          // bail if not list page
+          
+          if ( ! isList ) return;
+          
+          document
+          
+            .head
+            
+            .insertAdjacentHTML (
+            
+              'beforeend',
+              
+              `
+              
+                <meta content="noindex" id="${
+                
+                  codeKey
+                  
+                  }" name="robots">
+                  
+                `
+                
+              );
+              
+          };
+          
+      // domContentLoadedCallback ( );
       
-      By              : Thomas Creedon < http://www.tomsWeb.consulting/ >
+      //
       
-      no user serviceable parts below
+      document.addEventListener (
       
-      */
+        'DOMContentLoaded',
+        
+        domContentLoadedCallback
+        
+        );
+        
+      //
       
-    if ( ! twcsl.page.blog.list.is ) return; // bail if not blog listing
+      } ) ( );
+      
+    </script>
     
-    const selector = '<meta content="noindex" name="robots">';
-    
-    $( selector ).appendTo ( 'head' );
-    
-    } );
-    
-  </script>
+  <!-- end TWC Blog Page Non-Post Meta Noindex Tag Add -->

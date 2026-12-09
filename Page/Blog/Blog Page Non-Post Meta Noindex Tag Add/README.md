@@ -2,30 +2,32 @@
 
 ### [License][1]
 
+### Synopsis
+
+Add robots noindex meta tag to Blog Page non-post pages.
+
 ### Version
 
-  * 0.2.0
+  * 0.3.0
 
 #### Squarespace Versions
 
   * 7.1
 
-  * 7.0 ([Avenue][2], [Bedford template family][3], [Brine template family][4], [Five][5], [Montauk][6])
+  * 7.0 ([Avenue][2], [Bedford template family][3], [Brine template family][4],
+    [Five][5], [Montauk][6])
 
 ---
 
-## Install
+## Quick Install
 
-* Install [twcsl][7]. After you install twcsl be sure to continue on with the
-  rest of the steps.
-  
 * Options
 
   * Page Specific
   
     Use this option when you want to have this effect on only one Blog Page.
     
-    * Add code from file **[blog non-post pages meta noindex tag add.html][8]**
+    * Add code from file **[blog page non-post meta noindex tag add.html][8]**
       to Blog Settings > Advanced > Page Header Code Injection for the Page.
       Refer to [Inject code to a specific page][9] for details.
       
@@ -33,7 +35,7 @@
   
     Use this option when you want to have this effect on all Blog Pages.
     
-    * Add code from file **[blog non-post pages meta noindex tag add.html][8]**
+    * Add code from file **[blog page non-post meta noindex tag add.html][8]**
       to Website > Pages > Custom Code > Code Injection > FOOTER. Refer to
       [Add code to the header and footer][10] for details.
 
@@ -43,6 +45,12 @@ Please consider [making a donation][11].
 
 ## Changes
 
+* **2026-12-08**
+
+  * removed jQuery dependency
+  * removed twcsl dependency
+  * bumped version to 0.3.0 (commit )
+  
 * **2022-06-16**
 
   * use twcsl
@@ -59,7 +67,7 @@ Please consider [making a donation][11].
 [5]: https://support.squarespace.com/hc/en-us/articles/206544937-Five-template
 [6]: https://support.squarespace.com/hc/en-us/articles/205815568-Montauk-template-family
 [7]: https://github.com/tomsWebConsulting/twcsl#install-options
-[8]: blog%20non-post%20pages%20meta%20noindex%20tag%20add.html#L1
+[8]: blog%20page%20non-post%20meta%20noindex%20tag%20add.html#L1
 [9]: https://support.squarespace.com/hc/en-us/articles/205815908-Customize-parts-of-your-site-with-code-injection#h_01M2NCWRV1T972AWVEYDK081M9
 [10]: https://support.squarespace.com/hc/en-us/articles/205815908-Customize-parts-of-your-site-with-code-injection#h_01M2NCWRTZYTHPBF2AK5BDSRVP
 [11]: https://github.com/tomsWebConsulting/twcsl#make-a-donation
