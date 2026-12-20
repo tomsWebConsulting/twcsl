@@ -4,7 +4,7 @@
   
     // debugger;
     
-    /*
+    /*!
     
       overlay modal dialog
       
@@ -290,17 +290,20 @@
   
     // debugger;
     
-    /*
+    /*!
     
       store page to csv file
       
-      License         : < https://tinyurl.com/s872fb68 >
+      License            : < https://tinyurl.com/s872fb68 >
       
-      Version         : 0.1.0
+      Squarespace
+      Version           : 0.2.0
       
-      Copyright       : 2026 Thomas Creedon
-                        
-                        Tom's Web Consulting < http://www.tomsWeb.consulting/ >
+      Copyright         : 2026 Thomas Creedon
+                          
+                          Tom's Web Consulting
+                          
+                          < http://www.tomsWeb.consulting/ >
       
       no user serviceable parts below
       
@@ -308,9 +311,9 @@
       
     const
     
-      title = 'TWC Store Page to CSV File',
+      title = 'Store Page to CSV File',
       
-      version = '0.1.0',
+      version = '0.2.0',
     
       s = `${ title } v${ version }
       
@@ -328,25 +331,27 @@
     
     let dcmnt = windowTop.document;
     
-    const isEditor = dcmnt
+    const
     
-      .documentElement
+      titleAlert = `TWC ${ title }`,
       
-      .classList
+      isEditor = dcmnt
       
-      .contains ( 'squarespace-damask' );
-      
+        .documentElement
+        
+        .classList
+        
+        .contains ( 'squarespace-damask' );
+        
     if ( ! isEditor ) {
     
-      const s = `TWC ${ title }
+      const s = `${
       
-        Please log in to your Squarespace site.
+        titleAlert
         
-        `
+        }\n\nPlease log in to your Squarespace site.
         
-        .trim ( )
-        
-        .replace ( /^ +/gm, '' );
+        `;
         
       alert ( s );
       
@@ -370,15 +375,17 @@
       
     if ( ! dcmnt ) {
     
-      const s = `TWC ${ title }
+      const s = `
       
-        Error : can not find the site frame.
+        ${
         
-        `
-        
-        .trim ( )
-        
-        .replace ( /^ +/gm, '' );
+          titleAlert
+          
+          }\n\nError : can not find the site frame.
+          
+          `
+          
+        .trim ( );
         
       alert ( s );
       
@@ -408,8 +415,18 @@
         
     if ( ! isStorePage ) {
     
-      const s = `${ title }\n\nThis is not a Store Page.`;
+      const s = `
       
+        ${
+        
+          title
+          
+          }\n\nThis is not a Store Page.
+          
+        `
+        
+        .trim ( );
+        
       alert ( s );
       
       return; // bail if not store page
@@ -418,21 +435,121 @@
       
     const
     
-      atLeastOneDecimal = ( n ) => {
+      arrayToCsv = ( rows ) => {
       
-         n =
-         
-          Number.isInteger ( n )
+        const csv = rows
+        
+          .map ( row =>
           
-          ?
+            row
+            
+              .map ( v => {
+              
+                const
+                
+                  s = String ( v ?? '' ),
+                  
+                  escaped =
+                  
+                    s.replace ( /"/g, '""' ),
+                    
+                  hasMultipleUrls = (
+                  
+                    s.match (
+                    
+                      /https?:\/\//g
+                      
+                      )
+                      
+                    ||
+                    
+                    [ ]
+                    
+                    )
+                    
+                    .length
+                    
+                    >
+                    
+                    1,
+                    
+                  needsQuotes =
+                  
+                    /[",\n]/.test ( s );
+                    
+                v =
+                
+                  hasMultipleUrls
+                  
+                  ||
+                  
+                  needsQuotes
+                  
+                  ?
+                  
+                  `"${ escaped }"`
+                  
+                  :
+                  
+                  escaped;
+                  
+                return v;
+                
+                } )
+                
+              .join ( ',' )
+              
+            )
+            
+          .join ( '\n' );
           
-          n.toFixed ( 1 )
+        return csv;
+        
+        },
+        
+      categoryPathGet = ( id, tree ) => {
+      
+        const byId = new Map (
+        
+          tree.map ( c => [ c.id, c ] )
           
-          :
+          );
           
-          n.toString ( );
+        let
+        
+          path = [ ],
           
-        return n;
+          current = byId.get ( id );
+          
+        while ( current ) {
+        
+          path.push ( current.displayName );
+          
+          current =
+          
+            current.parentCategoryId
+            
+            ?
+            
+            byId.get (
+            
+              current.parentCategoryId
+              
+              )
+              
+            :
+            
+            null;
+            
+          }
+          
+        path = path
+        
+          .reverse ( )
+          
+          .join ( ' > ' );
+          
+        return path;
         
         },
         
@@ -446,7 +563,89 @@
           
           }/categories/tree`,
           
-      csvArray = [
+      fileNameGet = ( ) => {
+      
+        const
+        
+          d = new Date ( ),
+          
+          day = String ( d.getDate ( ) )
+          
+            .padStart ( 2, '0' ),
+            
+          month = d.toLocaleString ( 
+          
+            'en-US', { month : 'short' }
+            
+            ),
+            
+          time = d
+          
+            .toLocaleString (
+            
+              'en-US',
+              
+              {
+              
+                hour : '2-digit',
+                
+                hour12 : true,
+                
+                minute : '2-digit',
+                
+                second : '2-digit'
+                
+                }
+                
+              )
+              
+            .replace ( /:/g, '-' ),
+            
+          name = `products_${
+          
+            month
+            
+            }-${
+            
+              day
+              
+              }_${
+              
+                time
+                
+                }.csv`;
+                
+        return name;
+        
+        },
+          
+      fileOpen = async ( name ) => {
+      
+        const handle = await windowTop
+        
+          .showSaveFilePicker ( {
+          
+            suggestedName : name,
+            
+            types : [ {
+              
+              description : 'CSV',
+              
+              accept : {
+              
+                'text/csv' : [ '.csv' ]
+                
+                }
+                
+              } ]
+              
+            } );
+            
+        return handle;
+        
+        },
+        
+      headerArray = [
       
         [
         
@@ -524,109 +723,7 @@
           
         ],
         
-      getCategoryPath = ( id, tree ) => {
-      
-        const byId = new Map (
-        
-          tree.map ( c => [ c.id, c ] )
-          
-          );
-          
-        let
-        
-          path = [ ],
-          
-          current = byId.get ( id );
-          
-        while ( current ) {
-        
-          path.push ( current.displayName );
-          
-          current =
-          
-            current.parentCategoryId
-            
-            ?
-            
-            byId.get (
-            
-              current.parentCategoryId
-              
-              )
-              
-            :
-            
-            null;
-            
-          }
-          
-        path = path
-        
-          .reverse ( )
-          
-          .join ( ' > ' );
-          
-        return path;
-        
-        },
-        
-      getFileName = ( ) => {
-      
-        const
-        
-          d = new Date ( ),
-          
-          day = String ( d.getDate ( ) )
-          
-            .padStart ( 2, '0' ),
-            
-          month = d.toLocaleString ( 
-          
-            'en-US', { month : 'short' }
-            
-            ),
-            
-          time = d
-          
-            .toLocaleString (
-            
-              'en-US',
-              
-              {
-              
-                hour : '2-digit',
-                
-                hour12 : true,
-                
-                minute : '2-digit',
-                
-                second : '2-digit'
-                
-                }
-                
-              )
-              
-            .replace ( /:/g, '-' ),
-            
-          name = `products_${
-          
-            month
-            
-            }-${
-            
-              day
-              
-              }_${
-              
-                time
-                
-                }.csv`;
-                
-        return name;
-        
-        },
-          
-      getJsonObject = async ( url ) => {
+      jsonObjectGet = async ( url ) => {
       
         try {
         
@@ -682,145 +779,27 @@
               
             console.error ( s );
             
+            throw error;
+            
             }
             
         },
         
-      getProductsPage =
+      oneDecimalMinimum = ( n ) => {
       
-        async ( url, products = [ ] ) => {
-        
-          const obj = await getJsonObject ( url );
+        n =
+         
+          Number.isInteger ( n )
           
-          products.push ( ... obj.items );
+          ?
           
-          windowTop
+          n.toFixed ( 1 )
           
-            .twcOverlayModalDialog
-            
-            .setMessage (
-            
-              `Loaded ${
-              
-                products.length
-                
-                } products...`
-                
-              );
-              
-          if (
+          :
           
-            obj?.pagination?.nextPageUrl
-            
-            ) {
-            
-              const
-              
-                url = `${
-                
-                  obj
-                  
-                    .pagination
-                    
-                    .nextPageUrl
-                    
-                  }&${ urlSuffix }`,
-                  
-                promise = getProductsPage (
-                
-                  url,
-                  
-                  products
-                  
-                  );
-                  
-              return promise;
-              
-              }
-              
-          return products;
+          n.toString ( );
           
-          },
-          
-      getProductsPages = async ( url ) => {
-      
-        const promise =
-        
-          await getProductsPage ( url );
-          
-        return promise;
-        
-        };
-        
-      toCsv = ( rows ) => {
-      
-        const csv = rows
-        
-          .map ( row =>
-          
-            row
-            
-              .map ( v => {
-              
-                const
-                
-                  s = String ( v ?? '' ),
-                  
-                  escaped =
-                  
-                    s.replace ( /"/g, '""' ),
-                    
-                  hasMultipleUrls = (
-                  
-                    s.match (
-                    
-                      /https?:\/\//g
-                      
-                      )
-                      
-                    ||
-                    
-                    [ ]
-                    
-                    )
-                    
-                    .length
-                    
-                    >
-                    
-                    1,
-                    
-                  needsQuotes =
-                  
-                    /[",\n]/.test ( s );
-                    
-                v =
-                
-                  hasMultipleUrls
-                  
-                  ||
-                  
-                  needsQuotes
-                  
-                  ?
-                  
-                  `"${ escaped }"`
-                  
-                  :
-                  
-                  escaped;
-                  
-                return v;
-                
-                } )
-                
-              .join ( ',' )
-              
-            )
-            
-          .join ( '\n' );
-          
-        return  csv;
+        return n;
         
         },
         
@@ -836,87 +815,15 @@
         
         `?${ urlSuffix }`,
         
-      writeFile = async ( name, csv ) => {
+      productsArrayRowsAdd = (
       
-        try {
+        product,
         
-          const
-          
-            handle = await windowTop
-            
-              .showSaveFilePicker ( {
-              
-                suggestedName : name,
-                
-                types : [ {
-                  
-                  description : 'JSON',
-                  
-                  accept : {
-                  
-                    'ext/csv' : [ '.csv' ]
-                    
-                    }
-                    
-                  } ]
-                  
-                } );
-                
-            writable =
-            
-              await handle.createWritable ( );
-              
-          await writable.write ( csv );
-          
-          await writable.close ( );
-          
-          } catch ( error ) {
-          
-            const isAbort =
-            
-              error.name === 'AbortError';
-              
-            if ( isAbort ) {
-            
-              windowTop
-              
-                .twcOverlayModalDialog
-                
-                .close ( );
-                
-              return;
-              
-              }
-              
-            const s = `
-            
-              ${
-              
-                codeKey
-                
-                } there was an error opening the
-                
-                file, ${
-                
-                  error
-                  
-                  }.
-                  
-              `
-              
-              .trim ( )
-              
-              .replace ( /\s+/gm, ' ' );
-              
-            console.error ( s );
-            
-            }
-            
-        },
+        categories,
         
-      addCsvArrayRow =
-      
-        ( product, categories ) => {
+        productsArray
+        
+        ) => {
         
           const productTypeMap = {
           
@@ -939,7 +846,7 @@
               
               .map (
                 
-                id => getCategoryPath (
+                id => categoryPathGet (
                 
                   id,
                   
@@ -987,7 +894,7 @@
                   
                 .join ( ', ' ),
                 
-            description,
+            description = product.excerpt,
             
             hostedImageUrls = product
             
@@ -1271,21 +1178,21 @@
                   
                   tags,
                   
-                  atLeastOneDecimal (
+                  oneDecimalMinimum (
                   
                     v.weight
                     
                     ),
                     
-                  atLeastOneDecimal ( v.len ),
+                  oneDecimalMinimum ( v.len ),
                   
-                  atLeastOneDecimal (
+                  oneDecimalMinimum (
                   
                     v.width
                     
                     ),
                     
-                  atLeastOneDecimal (
+                  oneDecimalMinimum (
                   
                     v.height
                     
@@ -1299,7 +1206,7 @@
                   
                   ];
                   
-                csv.push ( row );
+                productsArray.push ( row );
                 
                 categoriesPaths
                 
@@ -1352,6 +1259,108 @@
                 
               );
               
+          },
+          
+      productsPageGet = async (
+      
+        url,
+        
+        categories,
+        
+        writable,
+        
+        count = 0
+        
+        ) => {
+        
+          const obj =
+          
+            await jsonObjectGet ( url );
+            
+          const productsArray = [ ];
+          
+          obj.items.forEach (
+          
+            p => productsArrayRowsAdd (
+            
+              p,
+              
+              categories,
+              
+              productsArray
+              
+              )
+              
+            );
+            
+          if ( productsArray.length ) {
+          
+            await writable.write (
+            
+              '\n'
+              
+              +
+              
+              arrayToCsv ( productsArray )
+              
+              );
+              
+            }
+            
+          count += obj.items.length;
+          
+          windowTop
+          
+            .twcOverlayModalDialog
+            
+            .setMessage (
+            
+              `Exported ${
+              
+                count
+                
+                } products...`
+                
+              );
+              
+          if (
+          
+            obj?.pagination?.nextPageUrl
+            
+            ) {
+            
+              const
+              
+                nextUrl = `${
+                
+                  obj
+                  
+                    .pagination
+                    
+                    .nextPageUrl
+                    
+                  }&${
+                  
+                    urlSuffix
+                    
+                    }`;
+                    
+              return await productsPageGet (
+              
+                nextUrl,
+                
+                categories,
+                
+                writable,
+                
+                count
+                
+                );
+                
+              }
+              
+          return count;
+          
           };
          
     windowTop
@@ -1360,59 +1369,101 @@
       
       .setTitle ( title );
       
-    windowTop
+    let writable;
     
-      .twcOverlayModalDialog
-      
-      .showMessage ( 'Loading...' );
-      
-    await Promise
+    try {
     
-      .all (
+      const handle = await fileOpen (
       
-        [
+        fileNameGet ( )
         
-          getJsonObject (
-          
-            collectionCategoriesUrl
-            
-            ),
-            
-          getProductsPages ( url )
-          
-          ]
-          
-        )
+        );
         
-      .then ( ( [ categories, products ] ) => {
+      windowTop
       
-        products.forEach (
+        .twcOverlayModalDialog
         
-          p => addCsvArrayRow (
-          
-            p,
-            
-            categories
-            
-            )
-            
-          );
-          
-        writeFile (
+        .showMessage ( 'Loading...' );
         
-          getFileName ( ),
-          
-          toCsv ( csvArray )
+      writable =
+      
+        await handle.createWritable ( );
+        
+      await writable.write (
+      
+        arrayToCsv ( headerArray )
+        
+        );
+        
+      const categories =
+      
+        await jsonObjectGet (
+        
+          collectionCategoriesUrl
           
           );
           
-        } );
-        
-    windowTop
-    
-      .twcOverlayModalDialog
+      await productsPageGet (
       
-      .close ( );
+        url,
+        
+        categories,
+        
+        writable
+        
+        );
+        
+      } catch ( error ) {
+      
+        if ( writable ) {
+        
+          await writable.abort ( );
+          
+          writable = null;
+          
+          }
+          
+        if ( error.name !== 'AbortError' ) {
+        
+          const s = `
+          
+            ${
+            
+              codeKey
+              
+              } export failed, ${
+              
+                error
+                
+                }.
+                
+            `
+            
+            .trim ( )
+            
+            .replace ( /\s+/gm, ' ' );
+            
+          console.error ( s );
+          
+          alert ( s );
+          
+          }
+          
+        } finally {
+        
+          if ( writable ) {
+          
+            await writable.close ( );
+            
+            }
+            
+          windowTop
+          
+            .twcOverlayModalDialog
+            
+            .close ( );
+            
+          }
       
     } ) ( );
     

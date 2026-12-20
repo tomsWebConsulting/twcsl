@@ -8,7 +8,7 @@ Save Store Page products to a CSV file.
 
 ### Version
 
-  * 0.1.0
+  * 0.2.0
 
 #### Squarespace Version
 
@@ -58,11 +58,11 @@ Please consider [making a donation][4].
 
 ## Changes
 
-<!-- * **2026-08-01**
+* **2026-12-19**
 
-  * fixed syntax error
-  * bumped version to 0.1.1
-  -->
+  * fixed issue with export not working with store pages with lots of products
+  * bumped version to 0.2.0
+  
 * **2026-08-02**
 
   * initial version
