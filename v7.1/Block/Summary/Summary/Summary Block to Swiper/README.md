@@ -52,9 +52,9 @@ Apply a swiper effect to Summary Blocks.
           
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e23b82662519e8cdbb78434e3d1ae6083eda2a1b/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e23b82662519e8cdbb78434e3d1ae6083eda2a1b/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.js"></script>
           
           <!-- end TWC Summary Block to Swiper -->
           
@@ -82,9 +82,9 @@ Apply a swiper effect to Summary Blocks.
           
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e23b82662519e8cdbb78434e3d1ae6083eda2a1b/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e23b82662519e8cdbb78434e3d1ae6083eda2a1b/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.js"></script>
           
           <!-- end TWC Summary Block to Swiper -->
           
@@ -153,7 +153,7 @@ Please consider [making a donation][11].
   -->
 * **2026-12-20**
 
-  * initial version (commit )
+  * initial version (commit e23b82662519e8cdbb78434e3d1ae6083eda2a1b)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: https://www.squarespace.com/pricing
