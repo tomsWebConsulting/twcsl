@@ -1,0 +1,481 @@
+<!-- begin TWC Summary Block to Swiper -->
+
+  <!--
+  
+    summary block to swiper
+    
+    Version           : 0.1.0
+    
+    Squarespace
+    Version           : 7.1
+    
+    Dependencies      : Swiper < https://swiperjs.com/ >
+    
+    Note              : the code is comprised of a style and script tag. both
+                        are needed for the full effect to work
+    
+    Copyright         : 2026 Thomas Creedon
+                        
+                        Tom's Web Consulting < http://www.tomsWeb.consulting/ >
+    
+    no user serviceable parts below
+    
+    -->
+    
+  <style>
+  
+    body:not( .sqs-is-page-editing ) {
+    
+      [ data-sqsp-block = "code" ]:has( x-twc-sbts ) {
+      
+        display : none;
+        
+        }
+        
+      [ data-sqsp-section ]:has( x-twc-sbts ) {
+      
+        /* resets */
+        
+        .summary-thumbnail-image {
+        
+          height : unset !important;
+          left : unset !important;
+          object-fit : unset !important;
+          position : unset !important;
+          top : unset !important;
+          
+          }
+          
+        [ data-sqsp-block = "summary" ] {
+        
+          /* begin image aspect ratio */
+          
+            /* auto */
+            
+            :not( [ data-image-aspect-ratio ] ) {
+            
+              --twc-sbts-thumbnail-aspect-ratio : unset;
+              
+              }
+              
+            /* 1:1 */
+            
+            [ data-image-aspect-ratio = "1" ] {
+            
+              --twc-sbts-thumbnail-aspect-ratio : 1/1;
+              
+              }
+              
+            /* 3:2 standard */
+            
+            [ data-image-aspect-ratio = "1.5" ] {
+            
+              --twc-sbts-thumbnail-aspect-ratio : 3/2;
+              
+              }
+              
+            /* 2:3 standard vertical */
+            
+            [ data-image-aspect-ratio = "0.6667" ] {
+            
+              --twc-sbts-thumbnail-aspect-ratio : 3/2;
+              
+              }
+              
+            /* 4:3 */
+            
+            [ data-image-aspect-ratio = "1.333" ] {
+            
+              --twc-sbts-thumbnail-aspect-ratio : 4/3;
+              
+              }
+              
+            /* 3:4 vertical */
+            
+            [ data-image-aspect-ratio = "0.75" ] {
+            
+              --twc-sbts-thumbnail-aspect-ratio : 3/4;
+              
+              }
+              
+            /* 16:9 widescreen */
+            
+            [ data-image-aspect-ratio = "1.7778" ] {
+            
+              --twc-sbts-thumbnail-aspect-ratio : 16/9;
+              
+              }
+              
+            /* ultra widescreen */
+            
+            [ data-image-aspect-ratio = "2.4" ] {
+            
+              --twc-sbts-thumbnail-aspect-ratio : 2.39/1;
+              
+              }
+              
+            /* end image aspect ratio */
+            
+          /* resets */
+          
+            .summary-block-setting-design-list .summary-item {
+            
+              margin-bottom : unset !important;
+              padding-bottom : unset !important;
+              
+              }
+              
+            .summary-thumbnail {
+            
+              padding-bottom : unset !important;
+              
+              }
+
+            /* end resets */
+            
+          }
+          
+        .summary-item-list-container {
+        
+          opacity : 0;
+          
+          &.swiper-initialized {
+          
+            opacity : 1;
+            
+            }
+            
+          }
+          
+        .summary-thumbnail-image {
+        
+          aspect-ratio : var( --twc-sbts-thumbnail-aspect-ratio );
+          width : 100% !important;
+          
+          }
+          
+        }
+        
+      }
+      
+    </style>
+    
+  <script>
+  
+    ( ( ) => {
+    
+      // debugger;
+      
+      const
+      
+        title = 'Summary Block to Swiper',
+        
+        version = '0.1.0',
+        
+        s = `
+        
+          ${ title } v${ version }
+          
+          License < https://tinyurl.com/s872fb68 >
+          
+          © 2026 Thomas Creedon
+          
+          Tom's Web Consulting < http://www.tomsWeb.consulting >
+          
+          `
+          
+          .replace ( /^\s+/gm, '' );
+          
+      console.log ( s );
+      
+      // globals
+      
+      {
+      
+        // initialize twc module
+        
+        window.twc = window.twc ??= { };
+        
+        // initialize twc sbts sub-module
+        
+        twc.sbts = twc.sbts ??= { };
+        
+        // initialize twc sbts swiper sub-module
+        
+        twc.sbts.swiper =
+        
+          twc.sbts.swiper ??= { };
+          
+        // initialize twc sbts swiper methods sub-module
+        
+        twc.sbts.swiper.methods =
+        
+          twc.sbts.swiper.methods ??= { };
+          
+        // initialize twc sbts swiper parameters sub-module
+        
+        twc.sbts.swiper.parameters =
+        
+          twc.sbts.swiper.parameters ??= { };
+          
+        }
+        
+      const loadCallback =
+      
+        ( ) => {
+        
+          const
+          
+            className = 'swiper',
+            
+            classNamePrefix =
+            
+              `${ className }-`,
+              
+            codeKey = 'twc-sbts',
+            
+            objectsMerge =
+            
+              ( obj1, obj2 ) => {
+              
+                const result = { ...obj1 };
+            
+                for ( const key in obj2 ) {
+                
+                  const
+                  
+                    isPlainObject =
+                    
+                      ( value ) => {
+                      
+                        const isPlain =
+                        
+                          value !== null
+                          
+                          &&
+                          
+                          typeof value
+                          
+                          ===
+                          
+                          'object'
+                          
+                          &&
+                          
+                          ! Array.isArray (
+                          
+                            value
+                            
+                            );
+                            
+                        return isPlain;
+                        
+                        },
+                        
+                    isRecurse =
+                    
+                      Object
+                      
+                        .prototype
+                        
+                        .hasOwnProperty
+                        
+                        .call ( obj2, key )
+                        
+                        &&
+                        
+                        isPlainObject (
+                        
+                          result [ key ]
+                          
+                          )
+                          
+                        &&
+                        
+                        isPlainObject (
+                        
+                          obj2 [ key ]
+                          
+                          );
+                          
+                  if ( isRecurse )
+                  
+                    result [ key ] =
+                    
+                      objectsMerge (
+                      
+                        result [ key ],
+                        
+                        obj2 [ key ]
+                        
+                        );
+                        
+                    else
+                    
+                      result [ key ] =
+                      
+                        obj2 [ key ];
+                        
+                  }
+              
+                return result;
+                
+                },
+                
+            options = codeKey
+            
+              .split ( '-' )
+              
+              .reduce (
+              
+                ( obj, key ) => obj?.[ key ],
+                
+                window
+                
+                ),
+                
+            parameters = objectsMerge (
+            
+              {
+              
+                freeMode : true,
+                
+                mousewheel : true,
+                
+                slidesPerView : 'auto',
+                
+                spaceBetween : 34
+                
+                },
+                
+              options.swiper.parameters
+              
+              );
+              
+          document
+          
+            .body
+            
+            .querySelectorAll (
+            
+              `[ data-sqsp-section ]:has( x-${
+              
+                codeKey
+                
+                } ) .summary-item-list-container`
+                
+              )
+              
+            .forEach (
+            
+              e => {
+              
+                const element = e
+                
+                  .querySelector (
+                  
+                    '.summary-item-list'
+                    
+                    );
+                  
+                e
+                
+                  .classList
+                  
+                  .add ( className );
+                  
+                element
+                
+                  .classList
+                  
+                  .add (
+                  
+                    `${
+                    
+                      classNamePrefix
+                      
+                      }wrapper`
+                      
+                    );
+                    
+                [
+                
+                  ...
+                  
+                  element.children
+                  
+                  ]
+                  
+                  .forEach (
+                  
+                    e => e
+                    
+                      .classList
+                      
+                      .add (
+                      
+                        `${
+                        
+                          classNamePrefix
+                          
+                          }slide`
+                          
+                        )
+                        
+                    )
+                    
+                }
+                
+              );
+              
+          parameters.on = { };
+          
+          for (
+          
+            const [ event, fs ]
+            
+            of
+            
+            Object.entries (
+            
+              options.swiper.methods
+              
+              )
+              
+            ) {
+
+              parameters.on [ event ] =
+              
+                ( ... args ) => {
+            
+                  for ( const f of fs )
+                  
+                    f ( ... args );
+                    
+                  };
+                  
+              }
+              
+          new Swiper (
+          
+            `.${ className }`,
+            
+            parameters
+            
+            );
+          
+          };
+          
+      window.addEventListener (
+      
+        'load',
+        
+        loadCallback
+        
+        );
+        
+      } ) ( );
+      
+    </script>
+    
+  <!-- end TWC Summary Block to Swiper -->

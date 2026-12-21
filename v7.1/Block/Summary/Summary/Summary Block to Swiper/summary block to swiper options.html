@@ -1,0 +1,228 @@
+<!-- begin TWC Summary Block to Swiper Options -->
+
+  <!--
+  
+    summary block to swiper options
+    
+    Version           : 0.1.0
+    
+    Squarespace
+    Version           : 7.1
+    
+    Copyright         : 2026 Thomas Creedon
+                        
+                        Tom's Web Consulting < http://www.tomsWeb.consulting/ >
+    
+    -->
+    
+  <script>
+  
+    ( ( ) => {
+    
+      // debugger
+      
+      const swiper = {
+      
+        parameters : {
+        
+          // optional, add Swiper initialization parameters here
+          
+          },
+          
+        methods : {
+        
+          /*
+          
+            optional, add after initialization on method events
+            
+            the format of each data structure is a swiper event name and an
+            array of functions. each function requires event parameters specific
+            to the event name and your custom function code
+            
+            following is an example data structure. copy the example data
+            structure below and paste after the example data structure. remove
+            the forward slash asterisk and asterisk forward slash lines from
+            before and after the example data structure. repeat for as many
+            event names as you need to customize.
+            
+            */
+            
+          /*
+          
+            [ enter event name here replacing nearest square brackets ] : [
+            
+              ( swiper, [ enter event name specific function parameters here replacing nearest square brackets ] ) => {
+              
+                [ enter function code here replacing nearest square brackets ]
+                
+                },
+                
+              ],
+              
+            */
+            
+          }
+          
+        };
+      
+      // no user serviceable parts below
+      
+      // initialize twc module
+      
+      window.twc = window.twc ??= { };
+      
+      // initialize twc sbts sub-module
+      
+      twc.sbts = twc.sbts ??= { };
+      
+      // initialize twc sbts swiper sub-module
+      
+      twc.sbts.swiper =
+      
+        twc.sbts.swiper ??= { };
+        
+      // initialize twc sbts swiper methods sub-module
+      
+      twc.sbts.swiper.methods =
+      
+        ( ( self ) => {
+        
+          for (
+          
+            const [ event, functions ]
+            
+            of
+            
+            Object.entries ( swiper.methods )
+            
+            ) {
+            
+              ( self [ event ] ??= [ ] )
+              
+                .push ( ... functions );
+                
+              }
+              
+        return self;
+        
+        } ) (
+        
+          twc.sbts.swiper.methods ??= { }
+          
+          );
+          
+      // initialize twc sbts swiper parameters sub-module
+      
+      twc.sbts.swiper.parameters =
+      
+        ( ( self ) => {
+        
+          const objectsMerge =
+          
+            ( obj1, obj2 ) => {
+            
+              const result = { ... obj1 };
+          
+              for ( const key in obj2 ) {
+              
+                const
+                
+                  isPlainObject =
+                  
+                    ( value ) => {
+                    
+                      const isPlain =
+                      
+                        value !== null
+                        
+                        &&
+                        
+                        typeof value
+                        
+                        ===
+                        
+                        'object'
+                        
+                        &&
+                        
+                        ! Array.isArray (
+                        
+                          value
+                          
+                          );
+                          
+                      return isPlain;
+                      
+                      },
+                      
+                  isRecurse =
+                  
+                    Object
+                    
+                      .prototype
+                      
+                      .hasOwnProperty
+                      
+                      .call ( obj2, key )
+                      
+                      &&
+                      
+                      isPlainObject (
+                      
+                        result [ key ]
+                        
+                        )
+                        
+                      &&
+                      
+                      isPlainObject (
+                      
+                        obj2 [ key ]
+                        
+                        );
+                        
+                if ( isRecurse )
+                
+                  result [ key ] =
+                  
+                    objectsMerge (
+                    
+                      result [ key ],
+                      
+                      obj2 [ key ]
+                      
+                      );
+                      
+                  else
+                  
+                    result [ key ] =
+                    
+                      obj2 [ key ];
+                      
+                }
+            
+              return result;
+              
+              };
+              
+          self = objectsMerge (
+          
+            self,
+            
+            swiper.parameters
+            
+            );
+            
+        return self;
+        
+        } ) (
+        
+          twc.sbts.swiper.parameters ??= { }
+          
+          );
+          
+      } ) ( );
+      
+    </script>
+    
+  <!-- end TWC Summary Block to Swiper Options -->

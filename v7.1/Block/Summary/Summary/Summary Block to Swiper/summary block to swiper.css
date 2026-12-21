@@ -1,0 +1,152 @@
+/*!
+
+  summary block to swiper
+  
+  Version           : 0.1.0
+  
+  Squarespace
+  Version           : 7.1
+  
+  Dependencies      : Swiper < https://swiperjs.com/ >
+  
+  Copyright         : 2026 Thomas Creedon
+                      
+                      Tom's Web Consulting < http://www.tomsWeb.consulting/ >
+  
+  no user serviceable parts below
+  
+  */
+  
+body:not( .sqs-is-page-editing ) {
+
+  [ data-sqsp-block = "code" ]:has( x-twc-sbts ) {
+  
+    display : none;
+    
+    }
+    
+  [ data-sqsp-section ]:has( x-twc-sbts ) {
+  
+    /* resets */
+    
+    .summary-thumbnail-image {
+    
+      height : unset !important;
+      left : unset !important;
+      object-fit : unset !important;
+      position : unset !important;
+      top : unset !important;
+      
+      }
+      
+    [ data-sqsp-block = "summary" ] {
+    
+      /* begin image aspect ratio */
+      
+        /* auto */
+        
+        :not( [ data-image-aspect-ratio ] ) {
+        
+          --twc-sbts-thumbnail-aspect-ratio : unset;
+          
+          }
+          
+        /* 1:1 */
+        
+        [ data-image-aspect-ratio = "1" ] {
+        
+          --twc-sbts-thumbnail-aspect-ratio : 1/1;
+          
+          }
+          
+        /* 3:2 standard */
+        
+        [ data-image-aspect-ratio = "1.5" ] {
+        
+          --twc-sbts-thumbnail-aspect-ratio : 3/2;
+          
+          }
+          
+        /* 2:3 standard vertical */
+        
+        [ data-image-aspect-ratio = "0.6667" ] {
+        
+          --twc-sbts-thumbnail-aspect-ratio : 3/2;
+          
+          }
+          
+        /* 4:3 */
+        
+        [ data-image-aspect-ratio = "1.333" ] {
+        
+          --twc-sbts-thumbnail-aspect-ratio : 4/3;
+          
+          }
+          
+        /* 3:4 vertical */
+        
+        [ data-image-aspect-ratio = "0.75" ] {
+        
+          --twc-sbts-thumbnail-aspect-ratio : 3/4;
+          
+          }
+          
+        /* 16:9 widescreen */
+        
+        [ data-image-aspect-ratio = "1.7778" ] {
+        
+          --twc-sbts-thumbnail-aspect-ratio : 16/9;
+          
+          }
+          
+        /* ultra widescreen */
+        
+        [ data-image-aspect-ratio = "2.4" ] {
+        
+          --twc-sbts-thumbnail-aspect-ratio : 2.39/1;
+          
+          }
+          
+        /* end image aspect ratio */
+        
+      /* resets */
+      
+        .summary-block-setting-design-list .summary-item {
+        
+          margin-bottom : unset !important;
+          padding-bottom : unset !important;
+          
+          }
+          
+        .summary-thumbnail {
+        
+          padding-bottom : unset !important;
+          
+          }
+
+        /* end resets */
+        
+      }
+      
+    .summary-item-list-container {
+    
+      opacity : 0;
+      
+      &.swiper-initialized {
+      
+        opacity : 1;
+        
+        }
+        
+      }
+      
+    .summary-thumbnail-image {
+    
+      aspect-ratio : var( --twc-sbts-thumbnail-aspect-ratio );
+      width : 100% !important;
+      
+      }
+      
+    }
+    
+  }
