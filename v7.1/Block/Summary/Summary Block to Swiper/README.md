@@ -52,9 +52,9 @@ Apply a swiper effect to Summary Blocks.
           
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@35e96ad73c4792a953e6bc574a539a7e3ab000f8/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@35e96ad73c4792a953e6bc574a539a7e3ab000f8/v7.1/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@35e96ad73c4792a953e6bc574a539a7e3ab000f8/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@35e96ad73c4792a953e6bc574a539a7e3ab000f8/v7.1/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.js"></script>
           
           <!-- end TWC Summary Block to Swiper -->
           
@@ -82,9 +82,9 @@ Apply a swiper effect to Summary Blocks.
           
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@35e96ad73c4792a953e6bc574a539a7e3ab000f8/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@35e96ad73c4792a953e6bc574a539a7e3ab000f8/v7.1/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@35e96ad73c4792a953e6bc574a539a7e3ab000f8/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@35e96ad73c4792a953e6bc574a539a7e3ab000f8/v7.1/Block/Summary/Summary%20Block%20to%20Swiper/summary%20block%20to%20swiper.min.js"></script>
           
           <!-- end TWC Summary Block to Swiper -->
           
