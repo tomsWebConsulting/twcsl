@@ -1,4 +1,4 @@
-# Store Page Product Add to Cart Button URL Redirect After Added to Cart
+# Store Page Add to Cart Button URL Redirect After Added to Cart
 
 ### [License][1]
 
@@ -9,7 +9,7 @@ cart.
 
 ### Version
 
-  * 0.3.0
+  * 0.4.0
 
 #### Squarespace Versions
 
@@ -62,6 +62,11 @@ Please consider [making a donation][8].
 
 ## Changes
 
+* **2026-12-01**
+
+  * update options to use module pattern
+  * bumped version to 0.4.0
+  
 * **2025-06-26**
 
   * checked v7.1 Products V2 compatibility

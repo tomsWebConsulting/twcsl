@@ -8,7 +8,7 @@ Fix the Footer at the bottom of the viewport.
 
 ### Version
 
-  * 0.1.1
+  * 0.1.2-development.0
 
 #### Squarespace Version
 
@@ -98,6 +98,11 @@ Please consider [making a donation][9].
 
 ## Changes
 
+* **2026-12-07**
+
+  * fixed issue with footer being under page content
+  * bumped version to 0.1.2-development.0 (commit f52ec6889573e88c914a7c315e7759f928dee464)
+    
 * **2026-11-30**
 
   * lifted and exposed margin-bottom CSS variable

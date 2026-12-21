@@ -1,33 +1,59 @@
-<!-- begin TWC Store Page Product Add to Cart Button URL Redirect After Added to Cart Options -->
+<!-- begin TWC Store Page Add to Cart Button URL Redirect After Added to Cart Options -->
 
   <!--
   
-    store page product add to cart button url redirect after added to cart options
+    store page add to cart button url redirect after added to cart options
     
-    License       : < https://tinyurl.com/s872fb68 >
+    License         : < https://tinyurl.com/s872fb68 >
     
-    Version       : 0.3.0-development.0
+    Version         : 0.4.0
     
-    SS Versions   : 7.1, 7.0
-    
-    Copyright     : 2021-2025 Thomas Creedon
-                    
-                    Tom's Web Consulting < http://www.tomsWeb.consulting/ >
+    Copyright       : 2021-2026 Thomas Creedon
+                      
+                      Tom's Web Consulting
+                      
+                      < http://www.tomsWeb.consulting/ >
     
     -->
     
-  <script type="application/vnd.twc.spatcbrtuapa">
+  <script>
   
-    {
+    ( ( ) => {
     
-      "url" : "[ enter url here between single quotes replacing square brackets ]",
+      // initialize twc module
       
-      // value is false or true
+      window.twc = window.twc || { };
       
-      "detailAutoClick" : false
+      // initialize twc spatcburaatc sub-module
       
-      }
+      twc.spatcburaatc = ( ( self ) => {
+      
+        const options = {
+        
+          url : '[ enter url here between single quotes replacing square brackets ]',
+          
+          // value is false or true
+          
+          detailAutoClick : false
+          
+          };
+          
+        Object
+        
+          .assign (
+          
+            self,
+            
+            options
+            
+            );
+            
+        return self;
+        
+        } ) ( twc.spatcburaatc || { } );
+        
+      } ) ( );
       
     </script>
     
-  <!-- end TWC Store Page Product Add to Cart Button URL Redirect After Added to Cart Options -->
+  <!-- end TWC Store Page Add to Cart Button URL Redirect After Added to Cart Options -->
