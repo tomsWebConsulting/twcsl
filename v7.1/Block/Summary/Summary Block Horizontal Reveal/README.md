@@ -53,9 +53,9 @@ Add a horizontal reveal swiper effect to Summary Blocks.
           
             <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
             
-            <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/Block/Summary/Summary%20Block%20Horizontal%20Reveal/summary%20block%20horizontal%20reveal.min.css" rel="stylesheet" type="text/css">
+            <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@f74f9a1fb38e757b24cee8b9e50ba52d26fedd94/v7.1/Block/Summary/Summary%20Block%20Horizontal%20Reveal/summary%20block%20horizontal%20reveal.min.css" rel="stylesheet" type="text/css">
             
-            <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/Block/Summary/Summary%20Block%20Horizontal%20Reveal/summary%20block%20horizontal%20reveal.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@f74f9a1fb38e757b24cee8b9e50ba52d26fedd94/v7.1/Block/Summary/Summary%20Block%20Horizontal%20Reveal/summary%20block%20horizontal%20reveal.min.js"></script>
             
             <!-- end TWC Summary Block Horizontal Reveal -->
             
@@ -79,9 +79,9 @@ Add a horizontal reveal swiper effect to Summary Blocks.
           
             <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
             
-            <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/Block/Summary/Summary%20Block%20Horizontal%20Reveal/summary%20block%20horizontal%20reveal.min.css" rel="stylesheet" type="text/css">
+            <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@f74f9a1fb38e757b24cee8b9e50ba52d26fedd94/v7.1/Block/Summary/Summary%20Block%20Horizontal%20Reveal/summary%20block%20horizontal%20reveal.min.css" rel="stylesheet" type="text/css">
             
-            <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@e7bfb45d18ec386c19d98d22587c959133f7946f/Block/Summary/Summary%20Block%20Horizontal%20Reveal/summary%20block%20horizontal%20reveal.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@f74f9a1fb38e757b24cee8b9e50ba52d26fedd94/v7.1/Block/Summary/Summary%20Block%20Horizontal%20Reveal/summary%20block%20horizontal%20reveal.min.js"></script>
             
             <!-- end TWC Summary Block Horizontal Reveal -->
             
@@ -135,7 +135,7 @@ Please consider [making a donation][12].
   -->
 * **2026-11-29**
 
-  * initial version
+  * initial version (commit f74f9a1fb38e757b24cee8b9e50ba52d26fedd94)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: https://www.squarespace.com/pricing
