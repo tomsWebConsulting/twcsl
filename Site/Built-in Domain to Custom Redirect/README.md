@@ -20,9 +20,17 @@ Redirect site visitors from your site's built-in domain to the primary domain.
 
 ## Quick Install
 
-Add code from file **[built-in domain to custom redirect.html][2]** to Website >
-Pages > Custom Code > Code Injection > HEADER. Refer to [Add code to the header
-and footer][3] for details.
+* v7.1
+
+  * Add code from file **[built-in domain to custom redirect.html][2]** to
+    Website > Pages > Custom Code > Code Injection > HEADER.
+    
+* v7.0
+
+  * Add code from file **[built-in domain to custom redirect.html][2]** to
+    Website > Pages > Website Tools > Custom Code > Code Injection > HEADER.
+    
+* Refer to [Add code to the header and footer][3] for details.
 
 ## Make a Donation
 
