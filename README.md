@@ -27,7 +27,7 @@ separately.
 
 ## Layout Overview
 
-twcsl contains 700 effects. Each effect has it's own version number, code,
+twcsl contains 703 effects. Each effect has it's own version number, code,
 read me, and etc. Each effect is independant. In other words all the effects are
 not necessarily designed to work together.
 
@@ -465,6 +465,12 @@ not necessarily designed to work together.
   
 * [Social Icon Discord Generic Icon to Discord Change](Social%20Icon%20Discord%20Generic%20Icon%20to%20Discord%20Change)
   
+* [Site](Site)
+  
+  * [Built-in Domain to Custom Redirect](Site/Built-in%20Domain%20to%20Custom%20Redirect)
+    
+    * [Built-in Domain to Custom Redirect.bbprojectd](Site/Built-in%20Domain%20to%20Custom%20Redirect/Built-in%20Domain%20to%20Custom%20Redirect.bbprojectd)
+      
 * [Change Unable to Add Item to Cart Alert for Unselected Variants](Change%20Unable%20to%20Add%20Item%20to%20Cart%20Alert%20for%20Unselected%20Variants)
   
 * [twcsl.bbprojectd](twcsl.bbprojectd)
