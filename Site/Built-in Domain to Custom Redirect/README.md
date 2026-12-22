@@ -38,7 +38,7 @@ Please consider [making a donation][4].
   -->
 * **2026-12-08**
 
-  * initial version
+  * initial version (commit ee6d9e06880d9ac731776a28d0a6eb7c7772c999)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: built-in%20domain%20to%20custom%20redirect.html#L1
