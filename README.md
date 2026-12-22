@@ -27,7 +27,7 @@ separately.
 
 ## Layout Overview
 
-twcsl contains 698 effects. Each effect has it's own version number, code,
+twcsl contains 700 effects. Each effect has it's own version number, code,
 read me, and etc. Each effect is independant. In other words all the effects are
 not necessarily designed to work together.
 
@@ -1195,6 +1195,10 @@ not necessarily designed to work together.
           
     * [Summary](v7.1/Block/Summary)
       
+      * [Summary Block Horizontal Reveal](v7.1/Block/Summary/Summary%20Block%20Horizontal%20Reveal)
+        
+        * [Summary Block Horizontal Reveal.bbprojectd](v7.1/Block/Summary/Summary%20Block%20Horizontal%20Reveal/Summary%20Block%20Horizontal%20Reveal.bbprojectd)
+          
       * [Events](v7.1/Block/Summary/Events)
         
         * [Summary Block Events Date Text Change](v7.1/Block/Summary/Events/Summary%20Block%20Events%20Date%20Text%20Change)
