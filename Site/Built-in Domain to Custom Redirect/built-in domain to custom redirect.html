@@ -1,0 +1,92 @@
+<!-- begin TWC Built-in Domain to Custom Redirect -->
+
+  <!--
+  
+    built-in domain to custom redirect
+    
+    License           : < https://tinyurl.com/s872fb68 >
+    
+    Version           : 0.1.0
+    
+    Squarespace
+    Versions          : 7.1, 7.0
+    
+    Copyright         : 2026 Thomas Creedon
+                        
+                        Tom's Web Consulting
+                        
+                        < http://www.tomsWeb.consulting/ >
+    
+    -->
+    
+  <script>
+  
+    ( ( ) => {
+    
+      debugger;
+      
+      const
+      
+        title = 'Built-in Domain to Custom Redirect',
+        
+        version = '0.1.0',
+        
+        s = `${ title } v${ version }
+        
+          License < https://tinyurl.com/s872fb68 >
+          
+          © 2026 Thomas Creedon
+          
+          Tom's Web Consulting < http://www.tomsWeb.consulting >`
+          
+          .replace ( /^\s+/gm, '' );
+          
+      console.log ( s );
+      
+      const isAuthenticatedAccount = window
+        
+        .Static
+        
+        .SQUARESPACE_CONTEXT
+        
+        .authenticatedAccount;
+        
+      // bail if authenticated
+      
+      if ( isAuthenticatedAccount ) return;
+      
+      const isBuiltinDomain =
+      
+        location.host
+        
+        ===
+        
+        Static
+        
+          .SQUARESPACE_CONTEXT
+          
+          .website
+          
+          .identifier
+          
+          +
+          
+          '.squarespace.com';
+          
+      // bail if not built-in domain
+      
+      if ( ! isBuiltinDomain ) return;
+      
+      location.host = Static
+      
+        .SQUARESPACE_CONTEXT
+        
+        .website
+        
+        .primaryDomain;
+        
+      } ) ( );
+      
+    </script>
+    
+  <!-- end TWC Built-in Domain to Custom Redirect -->
