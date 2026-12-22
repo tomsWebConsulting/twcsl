@@ -1,0 +1,18 @@
+/*!
+
+  summary block horizontal reveal
+  
+  Version           : 0.1.0
+  
+  Squarespace
+  Version           : 7.1
+  
+  Dependencies      : Summary Block to Swiper
+  
+  Copyright         : 2026 Thomas Creedon
+                      
+                      Tom's Web Consulting < http://www.tomsWeb.consulting/ >
+  
+  no user serviceable parts below
+  
+  */@keyframes twc-sbhr-scroll-hint{25%{transform:translateX(-104px)}50%{transform:translateX(-64px)}}body:not(.sqs-is-page-editing) [data-sqsp-section]:has(x-twc-sbts){--twc-sbhr-scroll-opacity:0;.twc-sbhr__empty--placeholder{width:var( --twc-sbhr-placeholder-width )}.summary-item-list{animation:twc-sbhr-scroll-hint 2s ease-out 1s 1 normal both running}.summary-item:nth-child(2):before{color:var( --twc-sbhr-color );content:var( --twc-sbhr-text );opacity:calc(1 - var( --twc-sbhr-scroll-opacity ));position:fixed;right:34px;text-transform:uppercase;top:50%}}

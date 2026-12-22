@@ -1,0 +1,72 @@
+<!-- begin TWC Summary Block Horizontal Reveal Options -->
+
+  <!--
+  
+    summary block to horizontal reveal options
+    
+    Version           : 0.1.0
+    
+    Squarespace
+    Version           : 7.1
+    
+    Dependencies      : Summary Block to Swiper
+    
+    Copyright         : 2026 Thomas Creedon
+                        
+                        Tom's Web Consulting < http://www.tomsWeb.consulting/ >
+    
+    -->
+    
+  <style>
+  
+    [ data-sqsp-section ]:has( x-twc-sbts ) {
+    
+      --twc-sbhr-text : '< scroll';
+      --twc-sbhr-color : rgb( 195, 195, 195 );
+      --twc-sbhr-placeholder-width : 100%;
+      
+      }
+      
+    </style>
+    
+  <script>
+  
+    ( ( ) => {
+    
+      // debugger
+      
+      const options = {
+      
+        initialTranslateX : -50
+        
+        };
+        
+      // do not change anything below, there be the borg here
+      
+      // initialize twc module
+      
+      window.twc = window.twc ??= { };
+      
+      // initialize twc sbhr sub-module
+      
+      twc.sbhr = ( ( self ) => {
+      
+        Object
+        
+          .assign (
+          
+            self,
+            
+            options
+            
+            );
+            
+        return self;
+        
+        } ) ( twc.sbhr ??= { } );
+        
+      } ) ( );
+      
+    </script>
+    
+  <!-- end TWC Summary Block Horizontal Reveal Options -->
