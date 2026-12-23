@@ -42,9 +42,9 @@ Fix the Footer at the bottom of the viewport using postion : fixed technique.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@386e65fb8168e9dd00433b31c0f0fed3e00375eb/v7.1/Element/Footer/Footer%20Fixed%20Position/footer%20fixed%20position.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@96f86be6936f846b5142eeb162c353677bc6da41/v7.1/Element/Footer/Footer%20Fixed%20Position/footer%20fixed%20position.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@386e65fb8168e9dd00433b31c0f0fed3e00375eb/v7.1/Element/Footer/Footer%20Fixed%20Position/footer%20fixed%20position.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@96f86be6936f846b5142eeb162c353677bc6da41/v7.1/Element/Footer/Footer%20Fixed%20Position/footer%20fixed%20position.min.js"></script>
           
           <!-- end TWC Footer Fixed Position -->
           
@@ -63,9 +63,9 @@ Fix the Footer at the bottom of the viewport using postion : fixed technique.
         
           <!-- License < https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1 > -->
           
-          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@386e65fb8168e9dd00433b31c0f0fed3e00375eb/v7.1/Element/Footer/Footer%20Fixed%20Position/footer%20fixed%20position.min.css" rel="stylesheet" type="text/css">
+          <link href="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@96f86be6936f846b5142eeb162c353677bc6da41/v7.1/Element/Footer/Footer%20Fixed%20Position/footer%20fixed%20position.min.css" rel="stylesheet" type="text/css">
           
-          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@386e65fb8168e9dd00433b31c0f0fed3e00375eb/v7.1/Element/Footer/Footer%20Fixed%20Position/footer%20fixed%20position.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/gh/tomsWebConsulting/twcsl@96f86be6936f846b5142eeb162c353677bc6da41/v7.1/Element/Footer/Footer%20Fixed%20Position/footer%20fixed%20position.min.js"></script>
           
           <!-- end TWC Footer Fixed Position -->
           
@@ -104,9 +104,9 @@ Please consider [making a donation][9].
   * fixed issue with footer being under page content
   * bumped version to 0.2.0-development.0 (commit 386e65fb8168e9dd00433b31c0f0fed3e00375eb)  
   -->
-* **2026-12-14**
+* **2026-12-22**
 
-  * initial version (commit 386e65fb8168e9dd00433b31c0f0fed3e00375eb)
+  * initial version (commit 96f86be6936f846b5142eeb162c353677bc6da41)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: https://www.squarespace.com/pricing
