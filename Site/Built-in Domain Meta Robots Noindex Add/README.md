@@ -46,7 +46,7 @@ Please consider [making a donation][4].
   -->
 * **2026-12-10**
 
-  * initial version
+  * initial version (commit 64971b88550afb537a0cc53f62b1e0c8d0b98586)
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
 [2]: built-in%20domain%20meta%20robots%20noindex%20add.html#L1
