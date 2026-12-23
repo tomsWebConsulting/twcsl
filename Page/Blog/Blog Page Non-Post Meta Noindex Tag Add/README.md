@@ -14,31 +14,22 @@ Add robots noindex meta tag to Blog Page non-post pages.
 
   * 7.1
 
-  * 7.0 ([Avenue][2], [Bedford template family][3], [Brine template family][4],
-    [Five][5], [Montauk][6])
+  * 7.0
 
 ---
 
 ## Quick Install
 
-* Options
+* v7.1
 
-  * Page Specific
-  
-    Use this option when you want to have this effect on only one Blog Page.
+  * Add code from file **[blog page non-post meta noindex tag add.html][7]** to
+    Website > Pages > Custom Code > Code Injection > HEADER.
     
-    * Add code from file **[blog page non-post meta noindex tag add.html][7]**
-      to Blog Settings > Advanced > Page Header Code Injection for the Page.
-      Refer to [Inject code to a specific page][8] for details.
-      
-  * Site-wide
-  
-    Use this option when you want to have this effect on all Blog Pages.
-    
-    * Add code from file **[blog page non-post meta noindex tag add.html][7]**
-      to Website > Pages > Custom Code > Code Injection > FOOTER. Refer to
-      [Add code to the header and footer][9] for details.
+* v7.0
 
+  * Add code from file **[blog page non-post meta noindex tag add.html][7]** to
+    Website > Pages > Website Tools > Custom Code > Code Injection > HEADER.
+    
 ## Make a Donation
 
 Please consider [making a donation][10].
@@ -61,11 +52,6 @@ Please consider [making a donation][10].
   * initial version
 
 [1]: https://github.com/tomsWebConsulting/twcsl/blob/main/LICENSE.txt#L1
-[2]: https://support.squarespace.com/hc/en-us/articles/205815498-Avenue-template
-[3]: https://support.squarespace.com/hc/en-us/articles/205825968-Bedford-template-family
-[4]: https://support.squarespace.com/hc/en-us/articles/212512738-Brine-template-family
-[5]: https://support.squarespace.com/hc/en-us/articles/206544937-Five-template
-[6]: https://support.squarespace.com/hc/en-us/articles/205815568-Montauk-template-family
 [7]: blog%20page%20non-post%20meta%20noindex%20tag%20add.html#L1
 [8]: https://support.squarespace.com/hc/en-us/articles/205815908-Customize-parts-of-your-site-with-code-injection#h_01M2NCWRV1T972AWVEYDK081M9
 [9]: https://support.squarespace.com/hc/en-us/articles/205815908-Customize-parts-of-your-site-with-code-injection#h_01M2NCWRTZYTHPBF2AK5BDSRVP
